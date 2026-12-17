@@ -1,0 +1,18 @@
+experiment: "E3"
+description: "Core empirical comparison: Grown Fine-Tuned vs Grown Frozen vs Scratch vs Naive Transfer vs Classical Net"
+n_qubits_small: 4
+n_qubits_large: 6
+patch_size: 8
+stride: 4
+sigma: 0.09803921568627451  # 25 / 255
+n_steps: 120
+pretrain_steps: 60
+batch_size: 64
+lr: 0.05
+n_seeds: 10
+seeds: [42, 101, 202, 303, 404, 505, 606, 707, 808, 909]
+target_psnr: 24.5  # Achievable target PSNR to measure evaluations-to-target
+train_dataset: "BSD68"
+max_train_images: 30
+max_val_images: 10
+output_dir: "results/e3_growth_vs_scratch"

@@ -1,0 +1,11 @@
+experiment: "E5"
+description: "Cross-dataset transfer from BSD68 to Set12, Kodak24, and synthetic texture domains"
+source_dataset: "BSD68"
+target_datasets: ["Set12", "Kodak24", "Smooth_Domain", "Textured_Domain"]
+patch_size: 8
+stride: 4
+sigma: 0.09803921568627451  # 25 / 255
+few_shot_steps: 20
+n_seeds: 10
+seeds: [42, 101, 202, 303, 404, 505, 606, 707, 808, 909]
+output_dir: "results/e5_dataset"

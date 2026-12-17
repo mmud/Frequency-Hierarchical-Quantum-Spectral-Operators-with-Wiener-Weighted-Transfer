@@ -1,0 +1,17 @@
+experiment: "E1"
+description: "Train small quantum spectral operator (6 qubits, 8x8 patches) on Gaussian denoising"
+n_qubits: 6
+patch_size: 8
+stride: 4
+sigma: 0.09803921568627451  # 25 / 255
+n_steps: 120
+batch_size: 64
+lr: 0.06
+n_seeds: 10
+seeds: [42, 101, 202, 303, 404, 505, 606, 707, 808, 909]
+train_dataset: "BSD68"
+test_dataset: "Set12"
+max_train_images: 30
+max_val_images: 10
+parameterization: "radial"
+output_dir: "results/e1_small_operator"

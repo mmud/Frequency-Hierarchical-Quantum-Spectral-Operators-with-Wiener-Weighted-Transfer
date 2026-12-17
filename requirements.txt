@@ -1,0 +1,15 @@
+# Exact Reproducibility Lockfile
+torch==2.13.0+cpu
+pennylane==0.45.1
+pennylane-lightning==0.45.0
+qiskit==2.5.2
+qiskit-aer==0.17.2
+numpy==2.5.3
+scipy==1.17.1
+matplotlib==3.10.8
+pytorch-msssim==1.0.0
+PyYAML==6.0.3
+pytest==9.1.1
+Pillow==12.0.0
+scikit-learn==1.8.0
+statsmodels==0.15.0

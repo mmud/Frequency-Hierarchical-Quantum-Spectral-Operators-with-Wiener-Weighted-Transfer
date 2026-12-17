@@ -1,0 +1,10 @@
+experiment: "E4"
+description: "Cross-resolution transfer across patch scales: 8x8 -> 16x16 -> 32x32"
+source_patch_size: 8
+target_patch_sizes: [8, 16, 32]
+sigma: 0.09803921568627451  # 25 / 255
+few_shot_steps: 25
+n_seeds: 10
+seeds: [42, 101, 202, 303, 404, 505, 606, 707, 808, 909]
+eval_dataset: "Set12"
+output_dir: "results/e4_resolution"

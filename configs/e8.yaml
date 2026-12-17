@@ -1,0 +1,9 @@
+experiment: "E8"
+description: "Quantum resource complexity, shot-noise scaling, and hardware noise simulation (Aer depolarizing noise)"
+qubit_range: [4, 6, 8, 10, 12]
+shots_list: [100, 500, 2000, 10000, 50000, 200000]
+noise_rates: [0.0, 0.0005, 0.001, 0.005, 0.01]
+eval_dataset: "Set12"
+patch_size: 8
+stride: 4
+output_dir: "results/e8_resources"

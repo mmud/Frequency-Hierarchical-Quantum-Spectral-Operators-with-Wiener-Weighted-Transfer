@@ -1,0 +1,9 @@
+experiment: "E2"
+description: "Verify function-preserving growth embeddings (E-a, E-b, E-c) vs random/naive baselines"
+n_qubits_small: 4
+n_qubits_large: 6
+n_qubits_xlarge: 8
+n_seeds: 10
+seeds: [42, 101, 202, 303, 404, 505, 606, 707, 808, 909]
+shots_list: [1000, 10000, 100000]
+output_dir: "results/e2_growth_verification"

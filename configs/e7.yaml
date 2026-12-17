@@ -1,0 +1,21 @@
+experiment: "E7"
+description: "Empirical validation of Theorem 2: Wiener-Weighted Transfer-Risk Bound across >=30 source-target pairs"
+patch_size: 8
+stride: 4
+n_source_models: 4
+source_configs:
+  - name: "BSD_sigma15"
+    dataset: "BSD68"
+    sigma: 0.058823529411764705
+  - name: "BSD_sigma25"
+    dataset: "BSD68"
+    sigma: 0.09803921568627451
+  - name: "Smooth_sigma20"
+    dataset: "Smooth"
+    sigma: 0.0784313725490196
+  - name: "Textured_sigma25"
+    dataset: "Textured"
+    sigma: 0.09803921568627451
+target_domains: ["Set12", "Kodak24", "BSD68_eval", "Smooth", "Textured"]
+target_sigmas: [0.0392156862745098, 0.0784313725490196, 0.09803921568627451, 0.1568627450980392]
+output_dir: "results/e7_transfer_risk"
